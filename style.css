@@ -1,0 +1,91 @@
+header{
+    text-align: center;
+    color: aliceblue;
+    font-weight: bold;
+    font-size: 100px;
+    padding-bottom: 50px;
+    padding-top: 50px;
+}
+.div{
+    text-align: center;
+    font-style: oblique;
+    font-size: 39px;
+    color: rgb(198, 229, 255);
+}
+.bg{
+    background-image: linear-gradient(to bottom, rgb(22, 22, 70),rgb(132, 112, 168));
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.center{
+    text-align: center;
+    padding-top: 25px;
+}
+button{
+    background-color: beige;
+    margin: 5px;
+    font-size: 28px;
+    color: rgb(68, 58, 78);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s, transform 0.2s;
+}
+
+button:hover{
+    background-color: rgb(68, 58, 78);
+    color: beige;
+    transform: scale(1.1);
+}
+
+.para{
+    text-align: left;
+    font-size: 28px;
+    color: rgb(198, 229, 255);
+    padding-bottom: 40px;
+}
+
+.h1{
+    text-align:left;
+    color: aliceblue;
+    font-weight: bold;
+    font-size: 40px;
+    padding-bottom: 50px;
+    padding-top: 50px;
+}
+
+.qns{
+    margin-top: 40px;
+    text-align: left;
+    font-size: 28px;
+    color: rgb(238, 245, 250);
+}
+
+#game {
+    font-size: 22px;
+    font-weight: bolder;
+}
+
+#restart {
+    font-size: 22px;
+    font-weight: bolder;
+}
+
+.choice{
+    background-color: rgb(11, 90, 100);
+    margin: 5px;
+    color: beige;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s, transform 0.2s;
+}
+
+.choice:hover{
+    background-color: rgb(130, 176, 212);
+    color: rgb(44, 44, 30);
+    transform: scale(1.1);
+}
+
+#status{
+    font-size: 22px;
+    color: rgb(198, 229, 255);
+}
